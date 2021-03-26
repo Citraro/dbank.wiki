@@ -1,0 +1,1 @@
+This is a follow along tutorial that will get me started in Blockchain technologies.
